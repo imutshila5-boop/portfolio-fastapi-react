@@ -1,0 +1,321 @@
+{
+  "profile": {
+    "name": "Shila Rahmah",
+    "role": "Software Engineer & Developer",
+    "tagline": "Crafting robust enterprise backends, scalable web systems, and high-performance mobile applications with artistic precision.",
+    "photo": "shila.jpeg",
+    "highlights": [
+      {
+        "icon": "server",
+        "label": "Laravel Architecture"
+      },
+      {
+        "icon": "smartphone",
+        "label": "Mobile Apps Dev"
+      },
+      {
+        "icon": "layout",
+        "label": "Modern UI/UX"
+      }
+    ],
+    "about": [
+      "I am a Software Engineer focused on developing Web and Mobile applications. I help companies build systems that increase operational efficiency, eliminate manual processes, and streamline data management through custom digital solutions tailored to business needs.",
+      "My expertise spans across complete system lifecycles—from responsive Frontend layouts and programming logic to robust Laravel backends, server management, and deployment."
+    ]
+  },
+  "skills": [
+    "Laravel 11/12",
+    "PHP 8.3+",
+    "PHP Native",
+    "Java",
+    "Flutter",
+    "Dart",
+    "Python",
+    "C++",
+    "MySQL",
+    "API Integration",
+    "Tailwind CSS",
+    "JavaScript",
+    "UI/UX Design",
+    "Server Deployment"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Sistem Aplikasi Web Absensi Karyawan & Payroll, Managemant Cuti, Managemant Report",
+      "description": "Sistem berbasis web yang dirancang untuk membantu perusahaan mengelola absensi karyawan, payroll, slip gaji, manajemen cuti, laporan kunjungan cabang, serta management report bulanan dalam satu platform yang terintegrasi.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "WebCam.js",
+        "Tailwind"
+      ],
+      "features": [
+        "Geolocation & Selfie Check-in",
+        "Auto Penalty Calculation",
+        "Branch Visit Reports"
+      ],
+      "images": [
+        "projects/1.jpg",
+        "projects/2.jpg",
+        "projects/3.jpg",
+        "projects/4.jpg",
+        "projects/5.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Sistem Timeline Project (Transparansi Klien)",
+      "description": "Platform manajemen proyek untuk mengelola timeline pekerjaan, monitoring progres, hingga verifikasi dokumen. Modul Invoice terintegrasi langsung dengan Timeline untuk menunjang transparansi penuh antara tim internal dan klien.",
+      "platform": "Web",
+      "tech": [
+        "Laravel 11",
+        "Breeze",
+        "MySQL",
+        "AlpineJS"
+      ],
+      "features": [
+        "Integrated Invoice Module",
+        "Multi-Entity (AMDAL & PBG)",
+        "Real-time Client Portal"
+      ],
+      "images": [
+        "projects/6.jpg",
+        "projects/7.jpg",
+        "projects/8.jpg",
+        "projects/9.jpg",
+        "projects/10.jpg",
+        "projects/11.jpg",
+        "projects/12.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Monitoring Absensi Karyawan, Managemant Cuti & Kalender Libur",
+      "description": "Sistem informasi berbasis web yang memudahkan perusahaan dalam mengelola absensi karyawan, pengajuan cuti dan izin, kalender libur, serta monitoring kehadiran melalui dashboard yang terintegrasi secara real-time.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "JavaScript",
+        "MySQL"
+      ],
+      "features": [
+        "Live Attendance Dashboard",
+        "Leave Management",
+        "Centralized Holiday Calendar"
+      ],
+      "images": [
+        "projects/13.jpg",
+        "projects/14.jpg",
+        "projects/15.jpg",
+        "projects/16.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sistem Absensi & Manajemen Karyawan (WFO/WFH)",
+      "description": "Sistem Absensi & Manajemen Karyawan merupakan aplikasi berbasis web yang mengintegrasikan absensi WFO/WFH, validasi lokasi GPS, verifikasi selfie, pengelolaan cuti dan izin, payroll, serta monitoring aktivitas karyawan dalam satu platform. Sistem ini membantu perusahaan meningkatkan akurasi kehadiran, mengurangi proses administrasi manual, dan menyediakan laporan operasional secara real-time untuk mendukung pengambilan keputusan.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "JavaScript",
+        "MySQL"
+      ],
+      "features": [
+        "Live Attendance Dashboard",
+        "Leave Management",
+        "Centralized Holiday Calendar"
+      ],
+      "images": [
+        "projects/17.jpg",
+        "projects/18.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Aplikasi Mobile Absensi & Manajemen Cuti",
+      "description": "Aplikasi mobile yang memudahkan karyawan melakukan absensi harian, mengajukan cuti dan izin, serta melihat riwayat kehadiran langsung melalui smartphone sehingga proses administrasi menjadi lebih praktis.",
+      "platform": "Mobile",
+      "tech": [
+        "Flutter / Java",
+        "RESTful API",
+        "Laravel Backend"
+      ],
+      "features": [
+        "Mobile Check-in",
+        "Leave Request Form",
+        "Attendance History"
+      ],
+      "images": [
+        "projects/19.jpg",
+        "projects/20.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Aplikasi Mobile Pemesanan Tiket Film",
+      "description": "Aplikasi mobile yang dirancang untuk memudahkan pengguna dalam mencari jadwal film, memilih kursi, melakukan pemesanan tiket, hingga melihat riwayat transaksi dalam satu aplikasi dengan tampilan yang sederhana.",
+      "platform": "Mobile",
+      "tech": [
+        "Java / Flutter",
+        "Firebase",
+        "Payment Gateway"
+      ],
+      "features": [
+        "Seat Selection",
+        "Movie Scheduling",
+        "Transaction History"
+      ],
+      "images": [
+        "projects/21.jpg",
+        "projects/22.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Sistem Payroll Penggajian Karyawan",
+      "description": "Sistem payroll berbasis web yang mengelola proses penggajian secara otomatis. Menangani perhitungan gaji, tunjangan, potongan, pembuatan slip gaji, hingga autentikasi password enkripsi yang aman.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "Bcrypt Security",
+        "MySQL"
+      ],
+      "features": [
+        "Automated Salary Calc",
+        "Payslip Generation",
+        "Allowance & Deductions"
+      ],
+      "images": [
+        "projects/23.jpg",
+        "projects/24.jpg",
+        "projects/25.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Sistem Kasir (Point of Sale / POS)",
+      "description": "Sistem kasir berbasis web yang mempermudah proses transaksi penjualan, pengelolaan produk, stok barang, serta penyusunan laporan penjualan secara real-time untuk mendukung operasional bisnis.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "JavaScript",
+        "MySQL"
+      ],
+      "features": [
+        "Real-time Transaction",
+        "Inventory Management",
+        "Sales Reporting"
+      ],
+      "images": [
+        "projects/26.jpg",
+        "projects/27.jpg",
+        "projects/28.jpg",
+        "projects/29.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "ERP : Kelola Leads, Data Karyawan, Absensi & Keuangan Multi-Entitas",
+      "description": "Sistem ERP berbasis web yang menyatukan pengelolaan leads dan penawaran, data karyawan beserta CV berkop surat PT, absensi, pengajuan dana, hingga persetujuan dan pelaporan keuangan. Setiap pengguna masuk dengan email dan kata sandi, lalu mengakses modul sesuai peran dan entitas yang diizinkan.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Tailwind"
+      ],
+      "features": [
+        "Multi-Entity & Role-Based Access",
+        "Leads, Follow Up & Monthly Recap",
+        "Employee CV PDF with Letterhead",
+        "Payment Request Approval Flow"
+      ],
+      "images": [
+        "projects/30.jpg",
+        "projects/31.jpg",
+        "projects/32.jpg",
+        "projects/33.jpg",
+        "projects/34.jpg",
+        "projects/35.jpg",
+        "projects/36.jpg",
+        "projects/37.jpg",
+        "projects/38.jpg",
+        "projects/39.jpg"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Aplikasi Absensi (Selfie, GPS & Kalender Kerja)",
+      "description": "Memudahkan karyawan dalam melakukan absensi harian dengan selfie dan validasi lokasi GPS, memantau ringkasan kehadiran (hadir, alpha, sakit, sisa cuti), mengajukan izin atau cuti, serta melihat kalender kerja dan agenda libur nasional langsung dari smartphone.",
+      "platform": "Mobile",
+      "tech": [
+        "Laravel",
+        "JavaScript",
+        "MySQL",
+        "Tailwind"
+      ],
+      "features": [
+        "Selfie & GPS Check-in",
+        "Attendance Summary Dashboard",
+        "Work Calendar & National Holidays",
+        "Leave / Permit Request"
+      ],
+      "images": [
+        "projects/40.jpg",
+        "projects/41.jpg",
+        "projects/42.jpg",
+        "projects/43.jpg"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Website Katering & Pemesanan Online (Dapur UMKM)",
+      "description": "Website katering untuk usaha UMKM yang menampilkan katalog menu nasi box, snack box, nasi khas dan tumpeng, prasmanan, serta minuman. Pelanggan dapat memilih paket, mengisi data pemesan, melihat ringkasan dan total harga secara otomatis, lalu mengirim pesanan untuk dikonfirmasi.",
+      "platform": "Web",
+      "tech": [
+        "Laravel",
+        "JavaScript",
+        "MySQL",
+        "Tailwind"
+      ],
+      "features": [
+        "Menu Catalog with Category Filter",
+        "Online Order Form",
+        "Automatic Order Summary & Total",
+        "WhatsApp Order Confirmation"
+      ],
+      "images": [
+        "projects/44.jpg",
+        "projects/45.jpg",
+        "projects/46.jpg",
+        "projects/47.jpg",
+        "projects/48.jpg"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "type": "email",
+      "label": "Email",
+      "url": "mailto:shilarrrr123@gmail.com"
+    },
+    {
+      "type": "whatsapp",
+      "label": "WhatsApp",
+      "url": "https://wa.me/6289637396581"
+    },
+    {
+      "type": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/shila-rahmah"
+    },
+    {
+      "type": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/rshilaaa"
+    }
+  ]
+}
