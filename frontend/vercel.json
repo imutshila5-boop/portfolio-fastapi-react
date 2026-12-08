@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://portfolio-fastapi-react.vercel.app/api/:path*" },
+    { "source": "/images/:path*", "destination": "https://portfolio-fastapi-react.vercel.app/images/:path*" }
+  ]
+}
